@@ -5497,3 +5497,421 @@ footer {
     }
 
 }
+
+
+/* PROJECTS GRID — TWO COLUMNS */
+
+.current-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 28px;
+}
+
+.current-project {
+    width: 100%;
+    min-width: 0;
+}
+
+.current-project-images {
+    height: 425px;
+}
+
+.current-project-image:only-child {
+    grid-column: 1 / -1;
+}
+
+.current-project-image:only-child img {
+    object-position: center;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .current-projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .current-project-images {
+        height: 300px;
+    }
+}
+
+
+/* ANTIPLOPY LOSI — REFERENCE GALLERY */
+
+.reference-gallery--single {
+    grid-template-columns: 1fr;
+}
+
+.reference-gallery--single .reference-group {
+    width: 100%;
+}
+
+.reference-gallery--single .reference-images {
+    grid-template-columns: 1fr;
+}
+
+.reference-gallery--single .reference-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.reference-gallery--single .reference-image img {
+    object-fit: contain;
+    background: #f1f5f9;
+}
+ 
+/* =========================================================
+   REFERENCE 3 — ANTIPLOPY LOSÍ
+   ========================================================= */
+
+/* MAIN CARD */
+
+.reference-card--losi {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+/* PROJECT INFORMATION */
+
+.reference-card--losi .reference-main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 45px 55px 35px;
+}
+
+.reference-card--losi .reference-heading {
+    width: 100%;
+}
+
+.reference-card--losi .reference-heading h3 {
+    max-width: 1100px;
+    font-size: clamp(27px, 3vw, 38px);
+    line-height: 1.3;
+    letter-spacing: -0.6px;
+}
+
+.reference-card--losi .reference-details {
+    display: grid;
+    grid-template-columns: 0.7fr 1.3fr;
+    gap: 35px;
+}
+
+/* GALLERY */
+
+.reference-gallery--losi {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 42px;
+    padding: 10px 40px 45px;
+}
+
+.reference-gallery--losi .reference-group {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* IMAGE GRID */
+
+.reference-gallery--losi .reference-images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+}
+
+.reference-gallery--losi .reference-images--final {
+    grid-template-columns: 1fr;
+}
+
+/* IMAGES */
+
+.reference-gallery--losi .reference-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 17px;
+    background: #f1f5f9;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.07);
+}
+
+.reference-gallery--losi .reference-images--final .reference-image {
+    aspect-ratio: 16 / 9;
+}
+
+.reference-gallery--losi .reference-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.reference-gallery--losi .reference-image:hover img {
+    transform: scale(1.025);
+}
+
+/* IMAGE DESCRIPTIONS */
+
+.reference-gallery--losi .reference-description {
+    max-width: 900px;
+    margin: 18px 0 0;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+/* GALLERY TITLES */
+
+.reference-gallery--losi .reference-group-title {
+    margin-bottom: 18px;
+}
+
+/* FOOTER */
+
+.reference-card--losi .reference-footer {
+    margin-top: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .reference-card--losi .reference-main {
+        padding: 35px 30px;
+    }
+
+    .reference-gallery--losi {
+        padding: 10px 25px 35px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .reference-card--losi .reference-main {
+        padding: 25px 20px;
+        gap: 20px;
+    }
+
+    .reference-card--losi .reference-heading h3 {
+        font-size: 24px;
+        line-height: 1.35;
+    }
+
+    .reference-card--losi .reference-details {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .reference-gallery--losi {
+        padding: 10px 18px 25px;
+        gap: 30px;
+    }
+
+    .reference-gallery--losi .reference-images {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .reference-gallery--losi .reference-images--final .reference-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    .reference-gallery--losi .reference-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+}
+
+
+/* =========================================================
+   ANTIPLOPY LOSI — FINAL GALLERY
+   ========================================================= */
+
+.reference-card--losi {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.reference-card--losi .reference-main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 45px 55px 35px;
+}
+
+.reference-card--losi .reference-heading h3 {
+    max-width: 1100px;
+    font-size: clamp(27px, 3vw, 38px);
+    line-height: 1.3;
+}
+
+.reference-card--losi .reference-details {
+    display: grid;
+    grid-template-columns: 0.7fr 1.3fr;
+    gap: 35px;
+}
+
+/* GALLERY */
+
+.reference-gallery--losi {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    width: 100%;
+    padding: 10px 40px 35px;
+    align-items: start;
+}
+
+.reference-gallery--losi .reference-group {
+    min-width: 0;
+    width: 100%;
+    margin: 0;
+    padding-bottom: 20px;
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+}
+
+.reference-gallery--losi .reference-group-title {
+    padding: 20px 22px;
+    margin: 0;
+}
+
+/* PROCESS PHOTOS */
+
+.reference-gallery--losi .reference-images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+    width: 100%;
+    align-items: start;
+}
+
+.reference-gallery--losi .reference-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    margin: 0;
+    overflow: hidden;
+    align-self: start;
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.reference-gallery--losi .reference-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: unset;
+    object-position: center;
+    transform: none;
+    transition: none;
+}
+
+/* FINISHED PROJECT */
+
+.reference-gallery--losi .reference-images--final {
+    display: block;
+    width: 100%;
+    margin: 0;
+}
+
+.reference-gallery--losi .reference-images--final .reference-image {
+    width: 100%;
+    height: auto;
+}
+
+/* DESCRIPTIONS */
+
+.reference-gallery--losi .reference-description {
+    margin: 16px 22px 0;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .reference-card--losi .reference-main {
+        padding: 35px 30px;
+    }
+
+    .reference-gallery--losi {
+        padding: 10px 25px 30px;
+        gap: 20px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .reference-card--losi .reference-main {
+        padding: 25px 20px;
+    }
+
+    .reference-card--losi .reference-details {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .reference-gallery--losi {
+        grid-template-columns: 1fr;
+        padding: 10px 18px 25px;
+        gap: 24px;
+    }
+
+    .reference-gallery--losi .reference-images {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* FIX — RIGHT PHOTO: ANTIPLOPY LOSI */
+
+.reference-gallery--losi .reference-images--final {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    display: block !important;
+}
+
+.reference-gallery--losi .reference-images--final .reference-image {
+    width: 100% !important;
+    height: 422px !important;
+    aspect-ratio: auto !important;
+    overflow: hidden;
+    background: #f1f5f9;
+}
+
+.reference-gallery--losi .reference-images--final .reference-image img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 70% !important;
+    transform: none !important;
+}
+
+@media (max-width: 750px) {
+    .reference-gallery--losi .reference-images--final .reference-image {
+        height: 300px !important;
+    }
+}
