@@ -5915,3 +5915,16 @@ footer {
         height: 300px !important;
     }
 }
+
+
+/* Rounded corners — ANTIPLOPY LOSI */
+
+.reference-gallery--losi .reference-image {
+    border-radius: 14px !important;
+    overflow: hidden;
+}
+
+.reference-gallery--losi .reference-image img {
+    border-radius: 14px !important;
+}
+ 
